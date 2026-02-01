@@ -1,0 +1,32 @@
+{
+  "name": "agentgrid",
+  "version": "0.1.0",
+  "description": "Infrastructure for agent-to-agent commerce",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentgrid/grid-token.git"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "infrastructure",
+    "blockchain",
+    "token"
+  ],
+  "author": "VictorKalimantan",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
